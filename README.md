@@ -1,5 +1,7 @@
 # yolopdf
 
+It doesn't work correctly yet. It's still early stage, still an experiment.
+
 An offline PDF editor for Fedora, Windows, and Android, sharing one MuPDF engine
 behind a C++ boundary. Tools focus on text, images, stamps, and pages.
 
